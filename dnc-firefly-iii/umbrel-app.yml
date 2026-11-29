@@ -3,6 +3,7 @@ id: dnc-firefly-iii
 category: finance
 name: Firefly III
 version: "6.7.12"
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/firefly-iii/icon.svg
 tagline: Your personal finance manager
 description: >-
   Firefly III is a manager for your personal finances. It is self-hosted and open source. This means that it's free, it has no ads and no tracking.
