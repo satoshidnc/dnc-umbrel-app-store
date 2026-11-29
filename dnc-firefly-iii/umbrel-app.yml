@@ -41,9 +41,9 @@ repo: https://github.com/firefly-iii/firefly-iii
 support: https://docs.firefly-iii.org/firefly-iii
 port: 30009
 gallery:
-  - 1.webp
-  - 2.webp
-  - 3.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/firefly-iii/1.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/firefly-iii/2.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/firefly-iii/3.jpg
 path: ""
 deterministicPassword: false
 torOnly: false
