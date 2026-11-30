@@ -13,7 +13,7 @@ dependencies:
   - bitcoin
 repo: https://github.com/iohzrd/ratum
 support: https://github.com/iohzrd/ratum
-port: 2100
+port: 2101
 gallery:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/datum/1.jpg
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/datum/2.jpg
