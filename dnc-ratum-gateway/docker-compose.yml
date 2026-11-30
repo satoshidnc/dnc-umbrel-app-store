@@ -5,7 +5,7 @@ services:
     environment:
       APP_HOST: dnc-ratum-gateway_datum_1
       APP_PORT: 2101
-
+      PROXY_AUTH_ADD: 'false'
   datum:
     image: ghcr.io/rleed/umbrel-ratum-gateway:latest
     entrypoint: ["/app/ratum-gateway"]
