@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: dnc-ratum-gateway
 category: bitcoin
 name: RATUM Gateway
-version: "v0.1.74-0.tweak2"
+version: "v0.1.74-0.tweak3"
 icon: https://raw.githubusercontent.com/satoshidnc/dnc-umbrel-app-store/master/images/ratum-gateway/icon.svg
 tagline: Self-sovereign Bitcoin mining
 description: >-
