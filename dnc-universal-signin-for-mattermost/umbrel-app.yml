@@ -4,7 +4,7 @@ name: Universal Sign-in for Mattermost
 icon: https://raw.githubusercontent.com/rleed/umbrel-auxiliary-app-store/master/images/mattermost-universal-sign-in/icon.svg
 tagline: Universal Sign-in for Mattermost
 category: Social
-version: "1.3.9"
+version: "1.3.10"
 port: 8766
 description: >-
   Universal Sign-in allows users to sign in using a Lightning node id or a Bitcoin address they control.
