@@ -4,7 +4,7 @@ services:
   app_proxy:
     environment:
       APP_HOST: dnc-ratum-gateway_datum_1
-      APP_PORT: 2100
+      APP_PORT: 2101
 
   datum:
     image: ghcr.io/rleed/umbrel-ratum-gateway:latest
