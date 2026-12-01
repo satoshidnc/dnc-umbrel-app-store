@@ -4,7 +4,7 @@ name: Redirector
 icon: https://raw.githubusercontent.com/satoshidnc/dnc-umbrel-app-store/master/images/redirector/icon.svg
 tagline: Redirector
 category: Developer
-version: "0.0.2"
+version: "0.0.3"
 port: 9842
 description: >-
   Redirector redirects the visitor to a different (official) website domain.
