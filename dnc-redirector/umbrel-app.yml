@@ -3,7 +3,7 @@ id: dnc-redirector
 name: Redirector
 icon: https://raw.githubusercontent.com/satoshidnc/dnc-umbrel-app-store/master/images/redirector/icon.svg
 tagline: Redirector
-category: Social
+category: Developer
 version: "0.0.1"
 port: 9842
 description: >-
