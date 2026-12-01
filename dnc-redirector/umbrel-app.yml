@@ -4,7 +4,7 @@ name: Redirector
 icon: https://raw.githubusercontent.com/satoshidnc/dnc-umbrel-app-store/master/images/redirector/icon.svg
 tagline: Redirector
 category: Developer
-version: "0.0.3"
+version: "0.0.4"
 port: 9842
 description: >-
   Redirector redirects the visitor to a different (official) website domain.
@@ -17,10 +17,8 @@ submission: https://github.com/rleed/redirector
 repo: https://github.com/rleed/redirector
 support: https://github.com/rleed/redirector/issues
 releaseNotes: |-
-  ## Configure the Redirector app as follows:
-  1. Login to your Umbrel via SSH
-  2. pico ~/umbrel/app-data/dnc-redirector/data/env
-  3. Restart the Redirector app for the changes to take effect
+  ## To configure the Redirector app, just:
+  Edit REDIRECTOR_TARGET in docker-compose.yml.
 
 dependencies: []
 path: ""
