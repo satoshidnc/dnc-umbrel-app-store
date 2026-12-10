@@ -22,3 +22,4 @@ services:
     ports:
       # datum gateway port
       - 23334:23334
+      - 21000:2101
