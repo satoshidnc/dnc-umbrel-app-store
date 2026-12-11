@@ -4,7 +4,7 @@ services:
   app_proxy:
     environment:
       APP_HOST: dnc-wikijs2_server_1
-      APP_PORT: 3002
+      APP_PORT: 3000
       PROXY_AUTH_ADD: "false"
   
   server:
@@ -15,5 +15,3 @@ services:
       - ${APP_DATA_DIR}/data:/data
       - ${APP_DATA_DIR}/repo:/app/wiki/data/repo
       - ${APP_DATA_DIR}/config:/config
-    ports:
-      - '3002:3000'
