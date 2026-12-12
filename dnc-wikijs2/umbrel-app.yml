@@ -3,7 +3,7 @@ id: dnc-wikijs2
 icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/master/wikijs/icon.svg
 category: developer
 name: WikiJS-2
-version: "2.5.316.tweak2"
+version: "2.5.316.tweak3"
 tagline: Make documentation a joy to write
 description: >-
   The most powerful and extensible open source Wiki software.
