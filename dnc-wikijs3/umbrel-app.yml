@@ -1,8 +1,8 @@
 manifestVersion: 1.1
-id: dnc-wikijs2
+id: dnc-wikijs3
 icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/master/wikijs/icon.svg
 category: developer
-name: WikiJS-2
+name: WikiJS-3
 version: "2.5.316"
 tagline: Make documentation a joy to write
 description: >-
