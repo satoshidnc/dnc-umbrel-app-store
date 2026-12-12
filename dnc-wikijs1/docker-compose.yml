@@ -12,6 +12,9 @@ services:
     image: linuxserver/wikijs:2.5.315@sha256:1cbb7cd39f62b12025b6cb5fea4f95629833162c72bf0604c568090f343c8665
     restart: on-failure
     volumes:
+      - ${APP_DATA_DIR}/data/favicon.ico:/app/wiki/assets/favicon.ico
+      - ${APP_DATA_DIR}/data/favicons:/app/wiki/assets/favicons
+      - ${APP_DATA_DIR}/data/manifest.json:/app/wiki/assets/manifest.json
       - ${APP_DATA_DIR}/data:/data
       - ${APP_DATA_DIR}/repo:/app/wiki/data/repo
       - ${APP_DATA_DIR}/config:/config
