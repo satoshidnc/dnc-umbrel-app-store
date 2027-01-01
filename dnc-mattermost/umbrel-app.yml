@@ -6,7 +6,7 @@ name: Mattermost
 tagline: Open-source alternative to Slack
 icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/icon.svg
 category: social
-version: "12.2.1"
+version: "12.2.1.dnc-1"
 port: 8765
 description: >-
   Mattermost is team chat you host yourself. Conversations are organized into channels, long discussions move into threads, and your messages and files are stored on your Umbrel. If you have used Slack or Microsoft Teams, it will feel familiar.
