@@ -3,7 +3,7 @@ id: dnc-universal-sign-in
 name: Universal Sign-in
 icon: https://raw.githubusercontent.com/satoshidnc/dnc-umbrel-app-store/master/images/universal-sign-in/icon.svg
 tagline: Universal Sign-in
-category: Social
+category: social
 version: "0.0.160"
 port: 8767
 description: >-
