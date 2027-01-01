@@ -47,4 +47,4 @@ releaseNotes: |-
   Mattermost recommends this update because it fixes security issues rated medium to high severity. It also adds stricter checks on requests sent over real-time chat connections and improves how Mattermost handles OAuth sign-in sessions.
 
   Full release notes can be found at https://github.com/mattermost/mattermost/releases/tag/v12.2.1
-path: ""
+path: "/chat"
