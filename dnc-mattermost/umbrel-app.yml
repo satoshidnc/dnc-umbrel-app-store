@@ -33,11 +33,11 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/1714
 repo: https://github.com/mattermost/mattermost
 support: https://forum.mattermost.com/
 gallery:
-  - 1.webp
-  - 2.webp
-  - 3.webp
-  - 4.webp
-  - 5.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/1.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/2.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/3.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/4.jpg
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/5.jpg
 defaultUsername: ""
 defaultPassword: ""
 dependencies: []
