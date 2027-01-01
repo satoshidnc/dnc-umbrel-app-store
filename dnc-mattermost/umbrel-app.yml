@@ -4,6 +4,7 @@ storage:
   dataRoot: data
 name: Mattermost
 tagline: Open-source alternative to Slack
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/mattermost/icon.svg
 category: social
 version: "12.2.1"
 port: 8765
