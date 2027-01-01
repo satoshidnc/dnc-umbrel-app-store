@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: mattermost
+id: dnc-mattermost
 storage:
   dataRoot: data
 name: Mattermost
